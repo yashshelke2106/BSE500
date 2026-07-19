@@ -142,7 +142,3 @@ Open:
 **Yash Shelke**
 
 ---
-
-# 📜 License
-
-This project is for educational and analytical purposes only.
